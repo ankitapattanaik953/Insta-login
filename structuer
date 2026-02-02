@@ -1,0 +1,21 @@
+src/
+│
+├── components/
+│   ├── LoginForm.jsx
+│   ├── InputField.jsx
+│   ├── Footer.jsx
+│
+├── pages/
+│   └── LoginPage.jsx
+│
+├── assets/
+│   ├── instagram-logo.png
+│   ├── phone-mockup.png
+│
+├── styles/
+│   ├── login.css
+│   ├── form.css
+│   └── responsive.css
+│
+├── App.jsx
+└── main.jsx

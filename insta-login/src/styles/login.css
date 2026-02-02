@@ -1,0 +1,42 @@
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fafafa;
+  gap: 32px;
+}
+
+/* Left image section */
+.phone-section {
+  display: flex;
+  align-items: center;
+}
+
+.phone-image {
+  height: 600px;
+}
+
+/* Right form section */
+.form-section {
+  width: 350px;
+}
+/* Tablet */
+@media (max-width: 1024px) {
+  .phone-section {
+    display: none;
+  }
+
+  .login-page {
+    justify-content: center;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .form-section {
+    width: 100%;
+    max-width: 350px;
+    margin: 0 16px;
+  }
+}

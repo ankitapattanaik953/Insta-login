@@ -1,0 +1,100 @@
+.login-card {
+  background: #fff;
+  border: 1px solid #dbdbdb;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Logo */
+.logo {
+  font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 36px;
+  margin-bottom: 32px;
+}
+
+/* Inputs */
+.input-field {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 8px;
+  background: #fafafa;
+  border: 1px solid #dbdbdb;
+  border-radius: 3px;
+  font-size: 14px;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #a8a8a8;
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  padding: 8px;
+  margin-top: 12px;
+  background-color: #0095f6;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-btn:disabled {
+  background-color: #b2dffc;
+  cursor: not-allowed;
+}
+
+/* Divider */
+.divider {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin: 20px 0;
+}
+
+.divider span {
+  flex: 1;
+  height: 1px;
+  background: #dbdbdb;
+}
+
+.divider p {
+  margin: 0 16px;
+  font-size: 12px;
+  color: #8e8e8e;
+  font-weight: 600;
+}
+
+/* Text links */
+.fb-login {
+  color: #385185;
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+.forgot {
+  font-size: 12px;
+  color: #00376b;
+  cursor: pointer;
+}
+
+/* Signup box */
+.signup-box {
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid #dbdbdb;
+  width: 100%;
+  text-align: center;
+}
+
+.signup-box span {
+  color: #0095f6;
+  font-weight: 600;
+  cursor: pointer;
+}

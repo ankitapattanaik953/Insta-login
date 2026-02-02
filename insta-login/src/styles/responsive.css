@@ -1,0 +1,77 @@
+/* =========================
+   TABLET (<= 1024px)
+   ========================= */
+   @media (max-width: 1024px) {
+    .login-page {
+      gap: 0;
+    }
+  
+    .form-section {
+      width: 380px;
+    }
+  
+    .login-card {
+      padding: 32px 40px;
+    }
+  }
+  
+  /* =========================
+     MOBILE (<= 768px)
+     ========================= */
+  @media (max-width: 768px) {
+    .login-page {
+      min-height: auto;
+      padding-top: 40px;
+    }
+  
+    .form-section {
+      width: 100%;
+      max-width: 100%;
+      margin: 0;
+    }
+  
+    .login-card {
+      border: none;
+      padding: 0 24px;
+      background: transparent;
+    }
+  
+    .logo {
+      font-size: 32px;
+      margin-bottom: 24px;
+    }
+  
+    .input-field {
+      font-size: 13px;
+      padding: 9px;
+    }
+  
+    .login-btn {
+      padding: 7px;
+      font-size: 14px;
+    }
+  
+    .signup-box {
+      border: none;
+      padding: 16px 0;
+      margin-top: 24px;
+    }
+  }
+  
+  /* =========================
+     SMALL MOBILE (<= 480px)
+     ========================= */
+  @media (max-width: 480px) {
+    .logo {
+      font-size: 30px;
+    }
+  
+    .login-card {
+      padding: 0 16px;
+    }
+  
+    .divider p {
+      font-size: 11px;
+    }
+  }
+  
